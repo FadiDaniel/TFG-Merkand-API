@@ -200,7 +200,8 @@ Once the application is running:
 
 [📖 Go to interactive documentation](#-api-documentation)
 
-> [!NOTE] The authentication endpoints (`/api/auth/*`) are public. All other endpoints require JWT authentication.
+> [!NOTE]
+>  The authentication endpoints (`/api/auth/*`) are public. All other endpoints require JWT authentication.
 
 ---
 
